@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #faf7f8;
+    color: #333;
+}
+
+/* Navigacija */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #b52b45;
+}
+
+.korpa-btn {
+    background: #b52b45;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.korpa-btn:hover {
+    background: #921f35;
+}
+
+/* Hero sekcija */
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(135deg, #fbe4e8 0%, #f4c4cd 100%);
+    color: #5c1322;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Glavni kontejner i kategorije */
+.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.kategorije {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+}
+
+.filter-btn {
+    padding: 0.5rem 1.2rem;
+    border: 2px solid #b52b45;
+    background: white;
+    color: #b52b45;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.filter-btn.aktivno, .filter-btn:hover {
+    background: #b52b45;
+    color: white;
+}
+
+/* Kartice proizvoda */
+.proizvodi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.kartica {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+}
+
+.kartica:hover {
+    transform: translateY(-5px);
+}
+
+.kartica img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background-color: #eee;
+}
+
+.kartica-info {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.kategorija-oznaka {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #b52b45;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.kartica h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.kartica p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+}
+
+.cena-akcija {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.cena {
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #222;
+}
+
+.dodaj-btn {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.dodaj-btn:hover {
+    background: #1b5e20;
+}
+
+/* Modal za korpu */
+.modal {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+}
+
+.skriveno {
+    display: none;
+}
+
+.modal-sadrzaj {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+}
+
+.zatvori {
+    position: absolute;
+    top: 15px; right: 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#stavke-korpe {
+    list-style: none;
+    margin: 1rem 0;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+#stavke-korpe li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.ukupno {
+    font-size: 1.2rem;
+    text-align: right;
+    margin: 1rem 0;
+}
+
+.naruci-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background: #b52b45;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    color: #777;
+    font-size: 0.9rem;
+}

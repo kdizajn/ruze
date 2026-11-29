@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasadnik Ruža | Online Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">🌹 Rasadnik Ruža</div>
+        <button class="korpa-btn" onclick="prikaziKorpu()">
+            🛒 Korpa (<span id="broj-u-korpi">0</span>)
+        </button>
+    </header>
+
+    <section class="hero">
+        <h1>Kraljice vašeg vrta</h1>
+        <p>Izaberite najkvalitetnije sadnice ruža direktno iz našeg rasadnika.</p>
+    </section>
+
+    <main class="container">
+        <!-- Dugmići za filtriranje kategorija -->
+        <div class="kategorije" id="kategorije-filter">
+            <button class="filter-btn aktivno" data-kategorija="sve">Sve ruže</button>
+            <button class="filter-btn" data-kategorija="Cajevke">Čajevke</button>
+            <button class="filter-btn" data-kategorija="Penjacice">Penjačice</button>
+            <button class="filter-btn" data-kategorija="Stablasice">Stablašice</button>
+            <button class="filter-btn" data-kategorija="Mnogocvetnice">Mnogocvetnice</button>
+        </div>
+
+        <!-- Mreža proizvoda koja se puni iz ruze.json -->
+        <div class="proizvodi-grid" id="lista-ruza">
+            <p>Učitavanje sadnica...</p>
+        </div>
+    </main>
+
+    <!-- Prozor za korpu (Modal) -->
+    <div id="korpa-modal" class="modal skriveno">
+        <div class="modal-sadrzaj">
+            <span class="zatvori" onclick="zatvoriKorpu()">&times;</span>
+            <h2>Vaša korpa</h2>
+            <ul id="stavke-korpe"></ul>
+            <p class="ukupno">Ukupno: <strong id="ukupna-cena">0</strong> RSD</p>
+            <button class="naruci-btn" onclick="zavrsiKupovinu()">Završi porudžbinu</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Rasadnik Ruža • Test verzija shopa</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

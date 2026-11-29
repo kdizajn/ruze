@@ -1,0 +1,883 @@
+{
+  "prodavnica": {
+    "naziv": "Rasadnik Vojinović",
+    "valuta": "RSD",
+    "telefon": "+381 63 811 9191",
+    "email": "shop@rasadnikvojinovic.com",
+    "adresa": "37245 Velika Drenova, Srbija"
+  },
+  "kategorije": [
+    {
+      "id": "polijante",
+      "naziv": "Polijante"
+    },
+    {
+      "id": "cajevke",
+      "naziv": "Čajevke"
+    },
+    {
+      "id": "penjacice",
+      "naziv": "Penjačice"
+    },
+    {
+      "id": "stablasice",
+      "naziv": "Stablašice"
+    },
+    {
+      "id": "poleguse",
+      "naziv": "Poleguše"
+    }
+  ],
+  "proizvodi": [
+    {
+      "id": 1,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Andjela",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/239-largehi/andjela.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/60-andjela.html"
+    },
+    {
+      "id": 2,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Diadem ljubicasti",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/240-largehi/diadem-ljubicasti.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/61-diadem-ljubicasti.html"
+    },
+    {
+      "id": 3,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Diadem rozi",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/243-largehi/diadem-rozi.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/62-diadem-rozi.html"
+    },
+    {
+      "id": 4,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Edelvajs",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/247-largehi/edelvajs.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/63-edelvajs.html"
+    },
+    {
+      "id": 5,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Frezija",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/250-largehi/frezija.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/64-frezija.html"
+    },
+    {
+      "id": 6,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Hokus Pokus",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/314-largehi/hokus-pokus.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/65-hokus-pokus.html"
+    },
+    {
+      "id": 7,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Jana",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/255-largehi/jana.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/66-jana.html"
+    },
+    {
+      "id": 8,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Koncept",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/258-largehi/koncept.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/67-koncept.html"
+    },
+    {
+      "id": 9,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Lambada",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/262-largehi/lambada.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/68-lambada.html"
+    },
+    {
+      "id": 10,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Laminuet",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/265-largehi/laminuet.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/69-laminuet.html"
+    },
+    {
+      "id": 11,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Lavaglut",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/266-largehi/lavaglut.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/70-lavaglut.html"
+    },
+    {
+      "id": 12,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Leonardo da Vinci",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/66-largehi/leonardo-da-vinci.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/71-leonardo-da-vinci.html"
+    },
+    {
+      "id": 13,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Lili Marlen",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/63-largehi/lili-marlen.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/72-lili-marlen.html"
+    },
+    {
+      "id": 14,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Mini Yellow",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/60-largehi/mini-yellow.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/73-mini-yellow.html"
+    },
+    {
+      "id": 15,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Nina Vejbul",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/55-largehi/nina-vejbul.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/74-nina-vejbul.html"
+    },
+    {
+      "id": 16,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Osirija",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/326-largehi/osirija.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/75-osirija.html"
+    },
+    {
+      "id": 17,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Papageno",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/51-largehi/papageno.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/76-papageno.html"
+    },
+    {
+      "id": 18,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Papalion",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/46-largehi/papalion.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/77-papalion.html"
+    },
+    {
+      "id": 19,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Porcelina",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/225-largehi/porcelina.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/21-porcelina.html"
+    },
+    {
+      "id": 20,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Sacmo",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/44-largehi/sacmo.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/79-sacmo.html"
+    },
+    {
+      "id": 21,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Samba",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/41-largehi/samba.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/80-samba.html"
+    },
+    {
+      "id": 22,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Skarlet",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/39-largehi/skarlet.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/81-skarlet.html"
+    },
+    {
+      "id": 23,
+      "kategorija": "polijante",
+      "kategorijaNaziv": "Polijante",
+      "naziv": "Vilijam Šekspir",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/34-largehi/vilijam-ekspir.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poliante/82-vilijam-ekspir.html"
+    },
+    {
+      "id": 24,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Ambasador",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/231-largehi/ambasador.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/20-ambasador.html"
+    },
+    {
+      "id": 25,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Ani Denike",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/204-largehi/anidenike.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/24-anidenike.html"
+    },
+    {
+      "id": 26,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Bakarola",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/207-largehi/bakarola.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/25-bakarola.html"
+    },
+    {
+      "id": 27,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Big Purple",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/211-largehi/bigpurple.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/26-bigpurple.html"
+    },
+    {
+      "id": 28,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Blue Moo",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/215-largehi/blumun.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/27-blumun.html"
+    },
+    {
+      "id": 29,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Dabl Dilajt",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/219-largehi/dabl-dilajt.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/28-dabl-dilajt.html"
+    },
+    {
+      "id": 30,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Dolče Vita",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/221-largehi/dolce-vita.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/29-dolce-vita.html"
+    },
+    {
+      "id": 31,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Elina",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/175-largehi/elina.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/30-elina.html"
+    },
+    {
+      "id": 32,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Elizabet",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/177-largehi/elizabet.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/31-elizabet.html"
+    },
+    {
+      "id": 33,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "First lady",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/187-largehi/frst-lady.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/33-frst-lady.html"
+    },
+    {
+      "id": 34,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Fontana",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/182-largehi/fontana.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/32-fontana.html"
+    },
+    {
+      "id": 35,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Glorija",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/189-largehi/glorija.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/34-glorija.html"
+    },
+    {
+      "id": 36,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Grand Gala",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/191-largehi/grandgala.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/35-grandgala.html"
+    },
+    {
+      "id": 37,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Heritaž",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/197-largehi/heritac.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/36-heritac.html"
+    },
+    {
+      "id": 38,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Ingrid Bergman",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/202-largehi/ingrid-bergman.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/37-ingrid-bergman.html"
+    },
+    {
+      "id": 39,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Kajzer",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/173-largehi/kajzer.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/38-kajzer.html"
+    },
+    {
+      "id": 40,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Karibija",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/169-largehi/karibija.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/39-karibija.html"
+    },
+    {
+      "id": 41,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Kronenberg",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/163-largehi/kronenberg.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/40-kronenberg.html"
+    },
+    {
+      "id": 42,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Landora",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/158-largehi/landora.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/41-landora.html"
+    },
+    {
+      "id": 43,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Monika",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/157-largehi/monika.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/42-monika.html"
+    },
+    {
+      "id": 44,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Mr Linkoln",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/150-largehi/mr-linkoln.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/43-mr-linkoln.html"
+    },
+    {
+      "id": 45,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Paskali",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/146-largehi/paskali.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/44-paskali.html"
+    },
+    {
+      "id": 46,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Perla",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/144-largehi/perla.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/45-perla.html"
+    },
+    {
+      "id": 47,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Red Berlin",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/139-largehi/red-berlin.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/46-red-berlin.html"
+    },
+    {
+      "id": 48,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Romantika",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/138-largehi/romantika.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/47-romantika.html"
+    },
+    {
+      "id": 49,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Šarl de Gol",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/134-largehi/arl-de-gol.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/48-arl-de-gol.html"
+    },
+    {
+      "id": 50,
+      "kategorija": "cajevke",
+      "kategorijaNaziv": "Čajevke",
+      "naziv": "Vivaldi",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/130-largehi/vivaldi.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/cajevke/49-vivaldi.html"
+    },
+    {
+      "id": 51,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Don Juan",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/235-largehi/don-juan.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/22-don-juan.html"
+    },
+    {
+      "id": 52,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Dukat",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/128-largehi/dukat.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/51-dukat.html"
+    },
+    {
+      "id": 53,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Galija",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/124-largehi/galija.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/52-galija.html"
+    },
+    {
+      "id": 54,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Handel",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/123-largehi/handel.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/53-handel.html"
+    },
+    {
+      "id": 55,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Parada",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/121-largehi/parada.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/54-parada.html"
+    },
+    {
+      "id": 56,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Pjer de Rosario",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/120-largehi/pjer-de-rosari.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/55-pjer-de-rosari.html"
+    },
+    {
+      "id": 57,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Renesans",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/115-largehi/renesans.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/56-renesans.html"
+    },
+    {
+      "id": 58,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Simpatija",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/114-largehi/simpatija.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/57-simpatija.html"
+    },
+    {
+      "id": 59,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Švaneza",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/108-largehi/vaneza.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/58-vaneza.html"
+    },
+    {
+      "id": 60,
+      "kategorija": "penjacice",
+      "kategorijaNaziv": "Penjačice",
+      "naziv": "Vestern",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/106-largehi/vestern.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/penjacice/59-vestern.html"
+    },
+    {
+      "id": 61,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Big Purple - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/271-largehi/big-purple-s.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/87-big-purple-s.html"
+    },
+    {
+      "id": 62,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Elina - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/325-largehi/elina.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/97-elina.html"
+    },
+    {
+      "id": 63,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Frezija - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/283-largehi/frezija.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/90-frezija.html"
+    },
+    {
+      "id": 64,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Gala+Landora - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/342-largehi/galalandora-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/106-galalandora-stablasica.html"
+    },
+    {
+      "id": 65,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Gala+Paskali - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/340-largehi/galapaskali-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/105-galapaskali-stablasica.html"
+    },
+    {
+      "id": 66,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Grand Gala - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/331-largehi/grand-gala.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/89-grand-gala.html"
+    },
+    {
+      "id": 67,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Jana - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/354-largehi/jana-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/112-jana-stablasica.html"
+    },
+    {
+      "id": 68,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Laminuet - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/346-largehi/laminuet-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/108-laminuet-stablasica.html"
+    },
+    {
+      "id": 69,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Landora - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/330-largehi/landora.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/88-landora.html"
+    },
+    {
+      "id": 70,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Mini Yellow - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/288-largehi/mini-yellow.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/91-mini-yellow.html"
+    },
+    {
+      "id": 71,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Nina Vejbul - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/324-largehi/nina-vejbul.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/96-nina-vejbul.html"
+    },
+    {
+      "id": 72,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Nina+Porcelina - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/344-largehi/ninaporcelina-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/107-ninaporcelina-stablasica.html"
+    },
+    {
+      "id": 73,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Orijent ekspres - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/348-largehi/orijent-ekspres-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/109-orijent-ekspres-stablasica.html"
+    },
+    {
+      "id": 74,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Orijent Ekspres - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/297-largehi/orijent-ekspres.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/94-orijent-ekspres.html"
+    },
+    {
+      "id": 75,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Orijent+Nina - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/300-largehi/orijentnina.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/95-orijentnina.html"
+    },
+    {
+      "id": 76,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Paskali - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/356-largehi/paskali-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/113-paskali-stablasica.html"
+    },
+    {
+      "id": 77,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Porcelina - Stablašica",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/335-largehi/porcelina-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/104-porcelina-stablasica.html"
+    },
+    {
+      "id": 78,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Romantika - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/294-largehi/romantika.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/93-romantika.html"
+    },
+    {
+      "id": 79,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Sačmo - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/352-largehi/sacmo-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/111-sacmo-stablasica.html"
+    },
+    {
+      "id": 80,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Skarlet - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/336-largehi/skarlet.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/92-skarlet.html"
+    },
+    {
+      "id": 81,
+      "kategorija": "stablasice",
+      "kategorijaNaziv": "Stablašice",
+      "naziv": "Vilijam Šekspir - Stablašica",
+      "cena": 600,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/350-largehi/vilijam-sekspir-stablasica.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/stablasice/110-vilijam-sekspir-stablasica.html"
+    },
+    {
+      "id": 82,
+      "kategorija": "poleguse",
+      "kategorijaNaziv": "Poleguše",
+      "naziv": "Anđela - Poleguša",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/321-largehi/angela.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poleguse/102-angela.html"
+    },
+    {
+      "id": 83,
+      "kategorija": "poleguse",
+      "kategorijaNaziv": "Poleguše",
+      "naziv": "Degenhart - Poleguša",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/323-largehi/degenhart.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poleguse/100-degenhart.html"
+    },
+    {
+      "id": 84,
+      "kategorija": "poleguse",
+      "kategorijaNaziv": "Poleguše",
+      "naziv": "Koncept - Poleguša",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/319-largehi/koncept.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poleguse/101-koncept.html"
+    },
+    {
+      "id": 85,
+      "kategorija": "poleguse",
+      "kategorijaNaziv": "Poleguše",
+      "naziv": "Skarlet - Poleguša",
+      "cena": 200,
+      "valuta": "RSD",
+      "slika": "https://rasadnikvojinovic.com/316-largehi/skarlet.jpg",
+      "originalLink": "https://rasadnikvojinovic.com/sr/poleguse/99-skarlet.html"
+    }
+  ]
+}
