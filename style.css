@@ -428,6 +428,107 @@ img {
     }
 }
 
+/* Moderan Hero sa lebdećim ružama i pokretnom trakom */
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 4rem 1rem 3rem 1rem;
+    background: radial-gradient(circle at top right, #ffe8ec 0%, #f5c6cf 50%, #ebb0bc 100%);
+}
+
+.hero h1, .hero p {
+    position: relative;
+    z-index: 2;
+    animation: heroUlaz 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero p {
+    animation-delay: 0.15s;
+}
+
+@keyframes heroUlaz {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Lebdeće ruže i latice u hero sekciji */
+.lebdeca-ruza {
+    position: absolute;
+    pointer-events: none;
+    user-select: none;
+    z-index: 1;
+    opacity: 0.75;
+    filter: drop-shadow(0 6px 12px rgba(181, 43, 69, 0.18));
+    animation: lebdenjeRuza linear infinite;
+}
+
+@keyframes lebdenjeRuza {
+    0% {
+        transform: translateY(110%) rotate(0deg) scale(0.9);
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.8;
+    }
+    85% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-280px) rotate(360deg) scale(1.1);
+        opacity: 0;
+    }
+}
+
+/* Beskonačna pokretna traka (Marquee stil) */
+.marquee-traka {
+    background: #5c1322;
+    color: #ffe8ec;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 0.65rem 0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.marquee-sadrzaj {
+    display: inline-block;
+    animation: kretanjeTrake 28s linear infinite;
+}
+
+@keyframes kretanjeTrake {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Glatko pojavljivanje kartica pri skrolovanju */
+.kartica {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+
+.kartica.vidljiva {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.kartica.vidljiva:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(181, 43, 69, 0.14);
+}
+
 
 
 @media (max-width: 480px) {

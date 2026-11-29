@@ -461,3 +461,82 @@ function ucitajStranicuProizvoda(prodavnica) {
         window.location.href = 'index.html';
 		}
 	}
+	
+	document.addEventListener('DOMContentLoaded', () => {
+    pokreniHeroAnimacije();
+    pokreniScrollAnimacije();
+});
+
+function pokreniHeroAnimacije() {
+    const hero = document.querySelector('.hero');
+    if (!hero) return;
+
+    // 1. Generisanje lebdećih ruža i latica u hero sekciji
+    const simboli = ['🌹', '🌸', '🌺', '🍃'];
+    const brojElemenata = 14;
+
+    for (let i = 0; i < brojElemenata; i++) {
+        const el = document.createElement('span');
+        el.className = 'lebdeca-ruza';
+        el.textContent = simboli[i % simboli.length];
+
+        const levo = Math.random() * 95;
+        const velicina = 18 + Math.random() * 22;
+        const trajanje = 7 + Math.random() * 8;
+        const kasnjenje = -(Math.random() * 10);
+
+        el.style.left = levo + '%';
+        el.style.bottom = '-40px';
+        el.style.fontSize = velicina + 'px';
+        el.style.animationDuration = trajanje + 's';
+        el.style.animationDelay = kasnjenje + 's';
+
+        hero.appendChild(el);
+    }
+
+    // 2. Blagi parallax efekat na pomeranje miša
+    hero.addEventListener('mousemove', (e) => {
+        const x = (e.clientX / window.innerWidth - 0.5) * 20;
+        const y = (e.clientY / window.innerHeight - 0.5) * 15;
+        const naslov = hero.querySelector('h1');
+        if (naslov) {
+            naslov.style.transform = 'translate(' + x + 'px, ' + y + 'px)';
+        }
+    });
+
+    // 3. Pokretna traka (Marquee) odmah ispod hero sekcije
+    const traka = document.createElement('div');
+    traka.className = 'marquee-traka';
+
+    const sadrzaj = document.createElement('div');
+    sadrzaj.className = 'marquee-sadrzaj';
+    const tekst = '🌹 RASADNIK VOJINOVIĆ  •  PREKO 85 SORTI RUŽA  •  ČAJEVKE  •  PENJAČICE  •  STABLAŠICE  •  POLIJANTE  •  POLEGUŠE  •  SLANJE KURIRSKOM SLUŽBOM  •  ';
+    sadrzaj.textContent = tekst + tekst;
+
+    traka.appendChild(sadrzaj);
+    hero.parentNode.insertBefore(traka, hero.nextSibling);
+}
+
+	function pokreniScrollAnimacije() {
+		const observer = new IntersectionObserver((entries) => {
+			entries.forEach(entry => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('vidljiva');
+					observer.unobserve(entry.target);
+				}
+			});
+		}, { threshold: 0.1 });
+
+		// Pratimo kada se učitaju kartice iz JSON-a
+		const proveriKartice = setInterval(() => {
+			const kartice = document.querySelectorAll('.kartica:not(.vidljiva)');
+			if (kartice.length > 0) {
+				kartice.forEach((k, index) => {
+					k.style.transitionDelay = (index % 4) * 0.08 + 's';
+					observer.observe(k);
+				});
+			}
+		}, 300);
+
+		setTimeout(() => clearInterval(proveriKartice), 10000);
+	}
