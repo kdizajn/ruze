@@ -15,11 +15,20 @@ async function ucitajPodatke() {
         }
         const podaci = await odgovor.json();
 
-        if (podaci.prodavnica) {
+                if (podaci.prodavnica) {
             const logoEl = document.querySelector('.logo');
             if (logoEl) {
-                logoEl.textContent = '🌹 ' + podaci.prodavnica.naziv;
+                logoEl.innerHTML = '';
+                const logoImg = document.createElement('img');
+                logoImg.src = 'logo-rasadnik-vojinovic.jpg';
+                logoImg.alt = podaci.prodavnica.naziv;
+                logoImg.style.cssText = 'height: 45px; width: auto; display: block;';
+                logoImg.onerror = function() {
+                    logoEl.textContent = '🌹 ' + podaci.prodavnica.naziv;
+                };
+                logoEl.appendChild(logoImg);
             }
+
 
             const footerEl = document.querySelector('footer');
             if (footerEl) {
