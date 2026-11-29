@@ -445,4 +445,10 @@ function ucitajStranicuProizvoda(prodavnica) {
 	sacuvajKorpu();
 	osveziKorpuUI();
 	zatvoriKorpu();
-}
+	}
+	function nastaviKupovinu() {
+    zatvoriKorpu();
+    if (window.location.pathname.includes('proizvod.html')) {
+        window.location.href = 'index.html';
+		}
+	}

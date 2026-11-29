@@ -354,6 +354,40 @@ footer {
     line-height: 1.8;
 }
 
+/* Dugmići u korpi */
+.korpa-dugmici {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 1rem;
+}
+
+.nastavi-btn {
+    flex: 1;
+    padding: 0.8rem;
+    background: #f1f1f1;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nastavi-btn:hover {
+    background: #e2e2e2;
+}
+
+.korpa-dugmici .naruci-btn {
+    flex: 1.2;
+}
+
+@media (max-width: 480px) {
+    .korpa-dugmici {
+        flex-direction: column-reverse;
+    }
+}
+
 @media (max-width: 768px) {
     .detalji-wrapper {
         grid-template-columns: 1fr;
