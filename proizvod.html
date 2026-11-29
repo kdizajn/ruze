@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalji ruže | Rasadnik Vojinović</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo" style="text-decoration: none;">🌹 Rasadnik Vojinović</a>
+        <button class="korpa-btn" onclick="prikaziKorpu()">
+            🛒 Korpa (<span id="broj-u-korpi">0</span>)
+        </button>
+    </header>
+
+    <main class="container">
+        <a href="index.html" class="nazad-link">← Nazad na sve ruže</a>
+        
+        <!-- Ovde se učitavaju svi detalji izabrane ruže -->
+        <div id="detalji-proizvoda" class="detalji-wrapper">
+            <p>Učitavanje podataka o ruži...</p>
+        </div>
+
+        <!-- Preporučene ruže iz iste kategorije -->
+        <section style="margin-top: 4rem;">
+            <h2 style="margin-bottom: 1.5rem; color: #5c1322;">Slične sorte iz iste kategorije</h2>
+            <div class="proizvodi-grid" id="slicne-ruze"></div>
+        </section>
+    </main>
+
+    <!-- Prozor za korpu (isti kao na početnoj) -->
+    <div id="korpa-modal" class="modal skriveno">
+        <div class="modal-sadrzaj">
+            <span class="zatvori" onclick="zatvoriKorpu()">&times;</span>
+            <h2>Vaša korpa</h2>
+            <ul id="stavke-korpe"></ul>
+            <p class="ukupno">Ukupno: <strong id="ukupna-cena">0</strong> RSD</p>
+            <button class="naruci-btn" onclick="zavrsiKupovinu()">Završi porudžbinu</button>
+        </div>
+    </div>
+
+    <footer></footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

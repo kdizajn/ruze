@@ -240,3 +240,122 @@ footer {
     color: #777;
     font-size: 0.9rem;
 }
+
+/* Dodatak za stranicu pojedinačnog proizvoda */
+.nazad-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: #b52b45;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.nazad-link:hover {
+    text-decoration: underline;
+}
+
+.detalji-wrapper {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.detalji-slika img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #f4f4f4;
+}
+
+.detalji-info h1 {
+    font-size: 2.2rem;
+    color: #222;
+    margin: 0.5rem 0 1rem 0;
+}
+
+.detalji-cena {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #b52b45;
+    margin-bottom: 1.5rem;
+}
+
+.opcije-kutija {
+    background: #faf7f8;
+    padding: 1.2rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #f0e1e4;
+}
+
+.opcije-red {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.kolicina-kontrola {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: white;
+    overflow: hidden;
+}
+
+.kolicina-kontrola button {
+    border: none;
+    background: #eee;
+    padding: 0.5rem 1rem;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.kolicina-kontrola input {
+    width: 50px;
+    text-align: center;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.veliko-dodaj-btn {
+    width: 100%;
+    padding: 1rem;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.veliko-dodaj-btn:hover {
+    background: #1b5e20;
+}
+
+.specifikacije {
+    margin-top: 1.5rem;
+    border-top: 1px solid #eee;
+    padding-top: 1rem;
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .detalji-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
